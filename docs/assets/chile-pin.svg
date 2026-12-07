@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="52" viewBox="0 0 148 52" role="img" aria-label="Hecho en Chile">
+  <defs>
+    <linearGradient id="pinFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#d52b1e" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="pinBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="flagGloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="flagClip">
+      <rect x="11" y="12" width="40" height="28" rx="5" ry="5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer metallic pin bezel -->
+  <rect x="1" y="1" width="146" height="50" rx="14" ry="14" fill="url(#pinBg)" stroke="url(#pinFrame)" stroke-width="1.6"/>
+  <!-- Top pin-tack dot -->
+  <circle cx="136" cy="11" r="3" fill="#38bdf8"/>
+  <circle cx="136" cy="11" r="1.2" fill="#e0f2fe"/>
+
+  <!-- Chilean Flag -->
+  <g clip-path="url(#flagClip)">
+    <!-- Top white stripe -->
+    <rect x="11" y="12" width="40" height="14" fill="#ffffff"/>
+    <!-- Bottom red stripe -->
+    <rect x="11" y="26" width="40" height="14" fill="#d52b1e"/>
+    <!-- Blue canton -->
+    <rect x="11" y="12" width="15" height="14" fill="#0039a6"/>
+    <!-- 5-point star centered at (18.5, 19) -->
+    <polygon points="18.5,14.5 19.65,17.8 23.1,17.85 20.35,19.9 21.35,23.2 18.5,21.2 15.65,23.2 16.65,19.9 13.9,17.85 17.35,17.8" fill="#ffffff"/>
+    <!-- Glass reflection -->
+    <rect x="11" y="12" width="40" height="28" fill="url(#flagGloss)"/>
+  </g>
+  <rect x="11" y="12" width="40" height="28" rx="5" ry="5" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.9"/>
+
+  <!-- Label -->
+  <text x="61" y="22" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.1" fill="#94a3b8">HECHO EN</text>
+  <text x="61" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="0.9" fill="#f8fafc">CHILE</text>
+</svg>
