@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/hyperos_settings_bg"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingStart="112dp"
+        android:paddingEnd="112dp"
+        android:paddingTop="32dp"
+        android:paddingBottom="40dp">
+
+        <!-- Header Bar: Xiaomi HyperOS / HarmonyOS TV Settings aesthetic -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/launcher_settings"
+                android:textColor="#FFFFFFFF"
+                android:textSize="28sp"
+                android:fontFamily="@string/font_medium"
+                android:letterSpacing="-0.01" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/hyperos_chip_bg"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
+                android:text="HyperCosmic TV OS"
+                android:textColor="#CC80D8FF"
+                android:textSize="12sp"
+                android:fontFamily="@string/font_medium" />
+        </LinearLayout>
+
+        <!-- Section 1: Home Dock & Grid Architecture -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/hyperos_panel_card"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="18dp">
+
+            <TextView
+                android:id="@+id/reorderChoice"
+                style="@style/SettingsRow"
+                android:layout_marginBottom="14dp"
+                android:text="@string/reorder"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/columns_label"
+                android:textColor="#CCFFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@string/font_medium" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:orientation="horizontal">
+
+                <TextView android:id="@+id/columns4" style="@style/SettingsColumnChoice" android:text="4" />
+                <TextView android:id="@+id/columns5" style="@style/SettingsColumnChoice" android:text="5" />
+                <TextView android:id="@+id/columns6" style="@style/SettingsColumnChoice" android:text="6" />
+                <TextView android:id="@+id/columns7" style="@style/SettingsColumnChoice" android:layout_marginEnd="0dp" android:text="7" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/rows_below_dock_label"
+                android:textColor="#CCFFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@string/font_medium" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:orientation="horizontal">
+
+                <TextView android:id="@+id/rows0" style="@style/SettingsColumnChoice" android:text="0" />
+                <TextView android:id="@+id/rows1" style="@style/SettingsColumnChoice" android:text="1" />
+                <TextView android:id="@+id/rows2" style="@style/SettingsColumnChoice" android:text="2" />
+                <TextView android:id="@+id/rows3" style="@style/SettingsColumnChoice" android:layout_marginEnd="0dp" android:text="3" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/dock_opacity_label"
+                android:textColor="#CCFFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@string/font_medium" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:orientation="horizontal">
+
+                <TextView android:id="@+id/dock100" style="@style/SettingsColumnChoice" android:text="100%" />
+                <TextView android:id="@+id/dock70" style="@style/SettingsColumnChoice" android:text="70%" />
+                <TextView android:id="@+id/dock50" style="@style/SettingsColumnChoice" android:text="50%" />
+                <TextView android:id="@+id/dock30" style="@style/SettingsColumnChoice" android:layout_marginEnd="0dp" android:text="30%" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Section 2: Appearance & Motion Engine -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:background="@drawable/hyperos_panel_card"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@+id/wallpaperChoice"
+                style="@style/SettingsRow" />
+
+            <TextView
+                android:id="@+id/weatherChoice"
+                style="@style/SettingsRow"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/animationsChoice"
+                style="@style/SettingsRow"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/advancedChoice"
+                style="@style/SettingsRow"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/advanced_effects_warning"
+                android:textColor="#99B8C8DC"
+                android:textSize="12.5sp" />
+        </LinearLayout>
+
+        <!-- Section 3: System & Theme Controls -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:background="@drawable/hyperos_panel_card"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@+id/openOnStartChoice"
+                style="@style/SettingsRow"
+                android:layout_marginBottom="10dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/followThemeChoice"
+                style="@style/SettingsRow"
+                android:text="@string/follow_theme" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/follow_theme_hint"
+                android:textColor="#99B8C8DC"
+                android:textSize="12.5sp" />
+
+            <TextView
+                android:id="@+id/defaultHomeChoice"
+                style="@style/SettingsRow"
+                android:layout_marginTop="12dp"
+                android:text="@string/home_settings" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                android:text="@string/home_settings_help"
+                android:textColor="#99B8C8DC"
+                android:textSize="12.5sp" />
+
+            <TextView
+                android:id="@+id/tvSettingsChoice"
+                style="@style/SettingsRow"
+                android:layout_marginTop="12dp"
+                android:text="@string/tv_settings" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

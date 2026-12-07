@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_marginStart="4dp"
+    android:layout_marginEnd="4dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Compact wide frosted-glass app card (104dp x 56dp); runtime sizing adapts to app count. -->
+    <FrameLayout
+        android:id="@+id/card"
+        android:layout_width="104dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center_horizontal"
+        android:focusable="true"
+        android:clickable="true"
+        android:defaultFocusHighlightEnabled="false">
+
+        <LinearLayout
+            android:id="@+id/cardRow"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/icon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:scaleType="fitCenter"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:contentDescription="@null" />
+
+        <View
+            android:id="@+id/shimmer"
+            android:layout_width="96dp"
+            android:layout_height="160dp"
+            android:layout_gravity="center"
+            android:background="@drawable/shimmer_specular"
+            android:visibility="gone" />
+
+        <View
+            android:id="@+id/focusLed"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clickable="false"
+            android:focusable="false"
+            android:importantForAccessibility="no" />
+    </FrameLayout>
+
+    <View
+        android:id="@+id/dotIndicator"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+
+</LinearLayout>

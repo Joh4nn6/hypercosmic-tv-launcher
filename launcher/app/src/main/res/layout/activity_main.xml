@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF000000"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- 24-Hour Solar Earth Dynamic Backdrop (Hardware Bitmaps) -->
+    <ImageView
+        android:id="@+id/bgEarthBase"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no" />
+
+    <ImageView
+        android:id="@+id/bgEarthFade"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:alpha="0"
+        android:importantForAccessibility="no" />
+
+    <!-- Lightweight static fallback stays hidden unless an EGL context/surface cannot be created. -->
+    <com.gathin.tvhome.SpaceFallbackView
+        android:id="@+id/spaceFallback"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:importantForAccessibility="no" />
+
+    <!-- OpenGL ES 2.0 Space Overlay View (GLThread) -->
+    <com.gathin.tvhome.SpaceOverlayView
+        android:id="@+id/spaceOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible" />
+
+    <!-- Cinematic top shelf artwork (hidden) -->
+    <ImageView
+        android:id="@+id/heroArt"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:alpha="0"
+        android:visibility="gone"
+        android:importantForAccessibility="no" />
+
+    <!-- Ambient glow in the colour of the focused dock app -->
+    <View
+        android:id="@+id/ambient"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone" />
+
+    <!-- Race-weekend panel (hidden dummy views) -->
+    <LinearLayout
+        android:id="@+id/racePanel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <View android:id="@+id/raceBar" android:layout_width="0dp" android:layout_height="0dp" />
+        <TextView android:id="@+id/raceKicker" android:layout_width="0dp" android:layout_height="0dp" />
+        <TextView android:id="@+id/raceHeadline" android:layout_width="0dp" android:layout_height="0dp" />
+        <TextView android:id="@+id/raceSessions" android:layout_width="0dp" android:layout_height="0dp" />
+        <LinearLayout android:id="@+id/racePager" android:orientation="horizontal" android:layout_width="0dp" android:layout_height="0dp" />
+    </LinearLayout>
+
+    <!-- Cinematic shelf scrim -->
+    <View
+        android:id="@+id/heroScrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:importantForAccessibility="no" />
+
+    <!-- Focused App Name (Hidden for pristine, un-cluttered HyperOS look) -->
+    <LinearLayout
+        android:id="@+id/hero"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="64dp"
+        android:layout_marginBottom="116dp"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:alpha="0">
+
+        <TextView
+            android:id="@+id/heroName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFFFF"
+            android:textSize="36sp"
+            android:fontFamily="@string/font_light"
+            android:letterSpacing="-0.01"
+            android:includeFontPadding="false"
+            android:singleLine="true" />
+
+        <TextView android:id="@+id/heroMeta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+        <LinearLayout android:id="@+id/heroDots" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Top Header: Compact Corner Frosted Glass Capsule with Clock and Weather -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp"
+        android:paddingTop="12dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <!-- Unified Status Capsule -->
+        <LinearLayout
+            android:id="@+id/leftBlock"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_alignParentStart="true"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/status_pill_bg"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:paddingStart="13dp"
+            android:paddingEnd="5dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp">
+
+            <TextClock
+                android:id="@+id/clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:format12Hour="h:mm a"
+                android:format24Hour="HH:mm"
+                android:textColor="#FFFFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@string/font_medium"
+                android:includeFontPadding="false" />
+
+            <View
+                android:id="@+id/clockDivider"
+                android:layout_width="1dp"
+                android:layout_height="12dp"
+                android:layout_marginStart="9dp"
+                android:layout_marginEnd="6dp"
+                android:background="#40FFFFFF" />
+
+            <LinearLayout
+                android:id="@+id/weatherBlock"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingStart="9dp"
+                android:paddingEnd="10dp"
+                android:focusable="true"
+                android:clickable="true"
+                android:nextFocusDown="@+id/grid">
+
+                <ImageView
+                    android:id="@+id/weatherIcon"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/weatherText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="0dp"
+                    android:text="@string/weather_not_configured"
+                    android:textColor="#E6FFFFFF"
+                    android:textSize="12sp"
+                    android:fontFamily="@string/font_medium"
+                    android:letterSpacing="0.02"
+                    android:includeFontPadding="false" />
+            </LinearLayout>
+
+            <!-- Hidden dummy elements to maintain compatibility with MainActivity bindings -->
+            <TextView
+                android:id="@+id/greeting"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+            <TextClock
+                android:id="@+id/date"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+            <TextClock
+                android:id="@+id/ampm"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/shamsiDate"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/lunarDate"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/stats" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+
+        <!-- Top Right: Settings Button (Hidden) -->
+        <LinearLayout
+            android:id="@+id/topButtons"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignBottom="@id/leftBlock"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:visibility="gone"
+            android:orientation="horizontal">
+
+            <TextView android:id="@+id/btnInputs" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+            <TextView android:id="@+id/btnWifi" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+            <TextView android:id="@+id/btnVpn" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+            <TextView android:id="@+id/btnReorder" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+            <TextView android:id="@+id/btnLibraryTop" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/btnSettings"
+                style="@style/TopButtonIcon"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:contentDescription="@string/settings"
+                android:drawableStart="@drawable/ic_settings"
+                android:nextFocusDown="@+id/grid" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <!-- Bottom Unified Frosted Acrylic Dock Shelf -->
+    <FrameLayout
+        android:id="@+id/dockContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="18dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/glass_dock_shelf"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/grid"
+            android:layout_width="wrap_content"
+            android:layout_height="84dp"
+            android:layout_gravity="center"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:clipToPadding="false"
+            android:clipChildren="false"
+            android:overScrollMode="never"
+            android:scrollbars="none"
+            android:descendantFocusability="afterDescendants" />
+    </FrameLayout>
+
+    <!-- Hidden Library Pill -->
+    <LinearLayout
+        android:id="@+id/btnLibraryPill"
+        android:orientation="horizontal"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone" />
+
+    <!-- Glass highlight view -->
+    <com.gathin.tvhome.GlassView
+        android:id="@+id/glass"
+        android:visibility="gone"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:alpha="0"
+        android:importantForAccessibility="no" />
+
+</FrameLayout>
