@@ -1,13 +1,13 @@
-# HyperCosmic TV OS — Technical Architecture, Visual Showcase & Deployment Guide
+# HyperSpace TV — Technical Architecture, Visual Showcase & Deployment Guide
 
-> **HyperCosmic TV OS** is an open-source, hardware-accelerated Android TV / Google TV launcher built on the reversible *CleanYourTV* foundation (`API 26+` / Android 8.0+). It pairs a **real-time OpenGL ES 2.0 3D-projected deep-space engine** with a **Xiaomi HyperOS / Huawei HarmonyOS-inspired frosted metallic glass interface** designed to run smoothly (~5–6 ms CPU / ~6 ms GPU per frame on Mali-G52) even on constrained `ro.config.low_ram=true` Smart TVs.
+> **HyperSpace TV** is an open-source, hardware-accelerated Android TV / Google TV launcher built on the reversible *CleanYourTV* foundation (`API 26+` / Android 8.0+). It pairs a **real-time OpenGL ES 2.0 3D-projected deep-space engine** with a **Xiaomi HyperOS / Huawei HarmonyOS-inspired frosted metallic glass interface** designed to run smoothly (~5–6 ms CPU / ~6 ms GPU per frame on Mali-G52) even on constrained `ro.config.low_ram=true` Smart TVs.
 
 ---
 
 ## Visual Overview (Live TV Hardware Captures)
 
 ### 1. Orbital Home Screen (`1920×1080`)
-![HyperCosmic TV OS Orbital Home Screen](screenshots/home-orbital-galaxy3d.png)
+![HyperSpace TV Orbital Home Screen](screenshots/home-orbital-galaxy3d.png)
 - **24-Hour Solar Earth (`Earth24HourWallpaper`):** Automatically switches among 24 hourly 4K Earth photographs (`tierra_00.jpg..tierra_23.jpg`) directly in GPU memory via `Bitmap.Config.HARDWARE`, synced cleanly to the TV's local clock.
 - **Tilted 3D Spiral Galaxy & 3D Ephemeris Moon (`SpaceOverlayView`):** A procedural 3D-inclined (~58°) spiral galaxy traverses upper deep space on a 120s cycle behind Earth, paired with a real-time UTC ephemeris 3D Moon featuring NASA LROC 2K normal-mapped craters and eclipses.
 - **Multi-Depth Parallax Starfield:** 1,600–1,850 spectral stars distributed across the entire dark sky in 3 parallax depth planes (distant pinpoints, mid-field galactic band, and diffraction-spiked supergiants) plus rare meteor trails.
@@ -67,10 +67,6 @@ Open this repository in Antigravity, Claude Code, Codex, Gemini CLI, or Cursor a
      TV_HOST=192.168.1.50 launcher/build-and-install.sh
      ```
    - **Earth 24h textures standalone (if pushing later):** `tools/push_earth_24h.ps1` / `tools/push_earth_24h.sh`.
-
-### Remote Control Note (`HomeKeyService` & Volume Hold-Repeat)
-- Enable `-HomeKeyService` (`HOME_KEY_SERVICE=1`) only if your remote needs global interception for `KEYCODE_ALL_APPS` (e.g. Xiaomi sticks) or global app/color shortcuts while inside other apps.
-- On certain Android TV / Google TV firmwares (including Xiaomi Android 11 and TCL Google TV), Android's `flagRequestFilterKeyEvents` (`key_filter=true`) causes the system to disable hardware hold-repeat on `VOL+` / `VOL-`. If that happens on your TV, push `"key_filter": false` in `config.json` (or disable `HomeKeyService` if your TV already opens HyperCosmic natively via `CATEGORY_HOME`).
 
 ---
 

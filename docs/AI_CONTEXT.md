@@ -1,4 +1,4 @@
-# AI Context — HyperCosmic TV OS (`hypercosmic-tv-launcher`)
+# AI Context — HyperSpace TV (`hypercosmic-tv-launcher`)
 
 Concise architectural onboarding brief for any coding assistant (`Antigravity`, `Claude Code`, `Codex`, `Gemini CLI`, `Cursor`) working in this repository.
 
@@ -40,7 +40,7 @@ Concise architectural onboarding brief for any coding assistant (`Antigravity`, 
 
 ### Remote Keys, Accessibility & Clock/Weather
 - **`HomeKeyService.java`** + **`GlassContextMenu.java`**: Optional AccessibilityService listening for `KEYCODE_ALL_APPS`, Red/Green/Yellow/Blue remote shortcuts (`F1–F4` and Linux evdev scancodes `398–401`), and clean Home interception.
-- **`VolumeKeys.java`**: Dispatches `AudioManager.STREAM_MUSIC` volume adjustments when software volume routing is active. **Important firmware note:** `flagRequestFilterKeyEvents` (`key_filter=true` in `config.json`) can block Android firmware hardware hold-repeat on `VOL+` / `VOL-` on some Xiaomi/TCL builds; set `"key_filter": false` or disable `HomeKeyService` when native Home works directly.
+- **`VolumeKeys.java`**: Optional software volume-step helper when `consume_volume_keys` or Accessibility key routing is enabled.
 - **`WeatherLocation.java` + `PuertoMonttWeather.java`**: Optional manually searched city weather via Open-Meteo (zero GPS/location permissions).
 
 ---

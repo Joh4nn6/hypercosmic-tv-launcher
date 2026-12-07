@@ -1,6 +1,6 @@
 <div align="center">
 
-# HyperCosmic TV OS
+# HyperSpace TV
 
 **A Minimalist, Hardware-Accelerated Android TV & Google TV Launcher**  
 *Real-time OpenGL ES 2.0 3D Space Engine · 24-Hour Solar Earth · Translucent Metallic Glass UI · Reversible ADB Optimization*
@@ -11,7 +11,7 @@
 
 <br>
 
-<img src="docs/screenshots/home-orbital-galaxy3d.png" alt="HyperCosmic TV OS Home Screen: 24-Hour Solar Earth, Real-Time 3D Lunar Relief, 3D Tilted Spiral Galaxy, Multi-Depth Parallax Starfield, and Frosted Metallic Glass Dock" width="900">
+<img src="docs/screenshots/home-orbital-galaxy3d.png" alt="HyperSpace TV Home Screen: 24-Hour Solar Earth, Real-Time 3D Lunar Relief, 3D Tilted Spiral Galaxy, Multi-Depth Parallax Starfield, and Frosted Metallic Glass Dock" width="900">
 
 <p><em>Captured live on an Android TV (1920×1080): 24h Solar Earth, 3D ephemeris Moon, tilted 3D spiral galaxy, 1,600-star parallax cosmos, compact corner HUD, and icon-first translucent glass dock.</em></p>
 
@@ -52,7 +52,7 @@
 
 ## Architecture & 3D Space Engine
 
-> **Is it "3D"? Technically accurate naming:** HyperCosmic TV OS does not embed a heavy game engine (like Unity or Unreal). Instead, it renders a **custom real-time OpenGL ES 2.0 / GLSL 3D-projected space engine** inside a dedicated off-UI-thread `TextureView` (`EGL14` + `Choreographer` VSync), layered behind a **hardware-accelerated HWUI `RenderThread` Glass UI**. This architecture achieves **~5–6 ms** frame times even on 1.7 GB `low_ram` Smart TVs (ARM Mali-G52).
+> **Is it "3D"? Technically accurate naming:** HyperSpace TV does not embed a heavy game engine (like Unity or Unreal). Instead, it renders a **custom real-time OpenGL ES 2.0 / GLSL 3D-projected space engine** inside a dedicated off-UI-thread `TextureView` (`EGL14` + `Choreographer` VSync), layered behind a **hardware-accelerated HWUI `RenderThread` Glass UI**. This architecture achieves **~5–6 ms** frame times even on 1.7 GB `low_ram` Smart TVs (ARM Mali-G52).
 
 | Layer | Technical Implementation | Key Capabilities |
 |---|---|---|
@@ -98,7 +98,7 @@ Android TVs expose the Android Debug Bridge (ADB) just like Android phones. Turn
 1. **On the TV:** `Settings → Device Preferences / System → About` → press OK on **Build** 7 times → back → **Developer options** → enable **USB debugging** (and **Network/ADB debugging** if shown).
 2. **Clone this repo:**
    ```bash
-   git clone <YOUR_GITHUB_REPO_URL> hypercosmic-tv-launcher
+   git clone https://github.com/Joh4nn6/hypercosmic-tv-launcher.git
    cd hypercosmic-tv-launcher
    ```
 3. **Run with your AI assistant (Antigravity, Claude Code, Codex, Gemini CLI, Cursor):**  

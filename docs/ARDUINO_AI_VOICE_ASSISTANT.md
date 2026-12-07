@@ -1,6 +1,6 @@
 # Asistente de Voz IA Local ("Alexa Casero"): Teléfono Antiguo + Arduino Ethernet + Smart TV
 
-Esta arquitectura convierte un **teléfono Android antiguo**, un **Arduino con Ethernet Shield (W5100 / W5500)** y tu **Smart TV con HyperCosmic TV OS** en un sistema de control doméstico e inteligente por voz **100% tuyo y sin cuotas mensuales**. El límite principal para integrarlo es la memoria y latencia del televisor, que se deben medir en el hardware objetivo; este repositorio no impone un techo fijo al tamaño del APK.
+Esta arquitectura convierte un **teléfono Android antiguo**, un **Arduino con Ethernet Shield (W5100 / W5500)** y tu **Smart TV con HyperSpace TV** en un sistema de control doméstico e inteligente por voz **100% tuyo y sin cuotas mensuales**. El límite principal para integrarlo es la memoria y latencia del televisor, que se deben medir en el hardware objetivo; este repositorio no impone un techo fijo al tamaño del APK.
 
 ---
 

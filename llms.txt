@@ -1,4 +1,4 @@
-# HyperCosmic TV OS — CleanYourTV Edition
+# HyperSpace TV — CleanYourTV Edition
 
 > Android TV / Google TV launcher (Android 8.0+, API 26+) with a Xiaomi HyperOS / Huawei HarmonyOS-inspired metallic glass design, an OpenGL ES 2.0 starfield, a local-hour Earth wallpaper, optional weather for a manually selected city, and reversible TV optimization tools. Rendering speed and vendor compatibility depend on the TV; see the device notes before installing.
 
@@ -12,7 +12,7 @@
 ## Documentation & Guides
 - [AI Onboarding Context](docs/AI_CONTEXT.md): Concise architecture map, class responsibilities, GPU/low-RAM guardrails, and exact test/build verification commands for coding assistants.
 - [Android TV Launcher Architect Skill](skills/android-tv-launcher-architect/SKILL.md): Reusable agent skill covering HyperOS/HarmonyOS Glass UI, OpenGL ES 2.0 3D pipeline, D-pad focus rules, and safe ADB rollout.
-- [HyperCosmic TV OS Architecture & GitHub Publishing Guide](docs/HYPERCOSMIC_TV_OS.md): Complete visual architecture, build & deployment steps, benchmarks, and discovery tags.
+- [HyperSpace TV Architecture & GitHub Publishing Guide](docs/HYPERCOSMIC_TV_OS.md): Complete visual architecture, build & deployment steps, benchmarks, and discovery tags.
 - [Ready-to-Use AI Prompts](prompts/README.md): Copy-paste prompts for coding agents to deploy on any Android TV brand, customize apps, or tweak visuals.
 - [Arduino Ethernet + Old Phone Local AI Voice Bridge](docs/ARDUINO_AI_VOICE_ASSISTANT.md): Architecture for building a local Alexa-style voice hub combining an old Android phone, Arduino with Ethernet Shield, and TV remote intents.
 - [Core CleanYourTV Manual](PROMPT.md): Safety rules for ADB debloating across Xiaomi, TCL, Hisense, Sony, Google TV, and Nvidia Shield.

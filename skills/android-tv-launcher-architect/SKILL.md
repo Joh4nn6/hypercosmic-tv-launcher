@@ -1,9 +1,9 @@
 ---
 name: android-tv-launcher-architect
-description: Principal Architect skill for HyperCosmic TV OS (Android TV / Google TV Launcher, OpenGL ES 2.0 3D Space Engine, Mali-G52 TBDR optimization, D-pad Focus/HWUI Glass UI, and safe ADB verification). Use whenever designing, auditing, or extending features in this repository.
+description: Principal Architect skill for HyperSpace TV (Android TV / Google TV Launcher, OpenGL ES 2.0 3D Space Engine, Mali-G52 TBDR optimization, D-pad Focus/HWUI Glass UI, and safe ADB verification). Use whenever designing, auditing, or extending features in this repository.
 ---
 
-# Android TV Launcher Architect — HyperCosmic TV OS
+# Android TV Launcher Architect — HyperSpace TV
 
 Read [`docs/AI_CONTEXT.md`](../../docs/AI_CONTEXT.md) and [`AGENTS.md`](../../AGENTS.md) alongside this skill before editing Java, GLSL, XML, or ADB scripts.
 
@@ -27,10 +27,9 @@ Read [`docs/AI_CONTEXT.md`](../../docs/AI_CONTEXT.md) and [`AGENTS.md`](../../AG
 
 ---
 
-## 2. D-Pad, Volume & Firmware Compatibility Checklist
+## 2. D-Pad & Firmware Compatibility Checklist
 
 - **Settings Return Consistency:** `LauncherSettingsActivity` changes increment `Config.SETTINGS_REVISION_KEY`; `MainActivity.onResume()` checks `Config.settingsChanged()` so returning Home rebuilds cleanly without half-clipped card states.
-- **Volume Hold-Repeat vs `HomeKeyService`:** Know that `flagRequestFilterKeyEvents` (`"key_filter": true` in `config.json`) can disable hardware hold-repeat on `VOL+` / `VOL-` on some Xiaomi/TCL Android TV firmwares. Document or default `key_filter` responsibly (`false` if continuous hardware volume hold is required when `HomeKeyService` is active) and support `AudioManager.STREAM_MUSIC` fallback in `VolumeKeys`.
 - **Safe ADB Lifecycle:** Never `pm uninstall`, never disable critical system/input packages (`AGENTS.md`), and verify Home activity resolution (`cmd package resolve-activity`) after every install.
 
 ---
