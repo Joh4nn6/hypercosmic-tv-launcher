@@ -4,27 +4,29 @@
 
 <div align="center">
 
-<h1>HyperSpace TV</h1>
+<img src="docs/assets/hero-banner-4k.png" alt="HyperSpace TV — Tu Smart TV elevada al cosmos" width="100%">
 
-<p><b>Pantalla de inicio limpia, rápida y animada para Android TV y Google TV.</b></p>
+<br><br>
 
 <p>
-  <a href="#capturas">Capturas</a> &nbsp;&bull;&nbsp;
-  <a href="#que-cambia">Qué hace</a> &nbsp;&bull;&nbsp;
-  <a href="#quick-start">Instalación</a> &nbsp;&bull;&nbsp;
-  <a href="#compatibilidad">Compatibilidad</a>
+  <a href="#compatibilidad"><img src="https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-8.0%2B-0ea5e9?style=for-the-badge&logo=android&logoColor=white" alt="Android TV 8.0+"></a>
+  <a href="#capturas"><img src="https://img.shields.io/badge/Dise%C3%B1o-HyperOS%20Glass-4f46e5?style=for-the-badge" alt="Diseño HyperOS Glass"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Instalaci%C3%B3n-1%20Comando-7c3aed?style=for-the-badge" alt="Instalación en 1 comando"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-10b981?style=for-the-badge" alt="Licencia MIT"></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-8.0%2B-18181b?style=flat-square" alt="Android TV 8.0+">
-  <img src="https://img.shields.io/badge/Licencia-MIT-18181b?style=flat-square" alt="Licencia MIT">
+  <a href="#capturas">📸 Capturas</a> &nbsp;&bull;&nbsp;
+  <a href="#que-cambia">✨ Qué incluye</a> &nbsp;&bull;&nbsp;
+  <a href="#quick-start">⚡ Instalar</a> &nbsp;&bull;&nbsp;
+  <a href="#compatibilidad">📺 Televisores</a>
 </p>
 
 <br>
 
 <img src="docs/screenshots/home-orbital-galaxy3d.png" alt="HyperSpace TV en pantalla principal" width="900">
 
-<p><sub>Captura directa desde un televisor real (1920×1080): la Tierra cambia según la hora, la Luna acompaña sus fases y la galaxia gira al fondo.</sub></p>
+<p><em>🌍 Captura real en televisor (1920×1080) — la Tierra cambia según la hora del día, la Luna muestra su fase real y una galaxia gira al fondo sin volver lenta la tele.</em></p>
 
 </div>
 
@@ -32,31 +34,31 @@
 
 <a id="capturas"></a>
 
-## Capturas reales
+## 🎨 Capturas reales en Smart TV
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/screenshots/app-library-glass.png" alt="Biblioteca de aplicaciones"><br>
-      <b>Todas tus apps en tarjetas translúcidas</b><br>
-      <sub>Adapta automáticamente los íconos de cualquier aplicación instalada.</sub>
+      <img src="docs/screenshots/app-library-glass.png" alt="Biblioteca horizontal de apps"><br>
+      <b>📚 Todas tus apps con estilo uniforme</b><br>
+      <sub>Adapta automáticamente cualquier app instalada a tarjetas oscuras translúcidas.</sub>
     </td>
     <td width="50%" align="center">
       <img src="docs/screenshots/launcher-settings-hyperos.png" alt="Ajustes en pantalla"><br>
-      <b>Ajustes simples en pantalla</b><br>
-      <sub>Cambia columnas, filas, opacidad, animaciones y ciudad del clima sin reiniciar.</sub>
+      <b>⚙️ Ajustes limpios en pantalla</b><br>
+      <sub>Cambia columnas, filas, transparencia, animaciones y clima en segundos.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/screenshots/hud-weather-focus.png" alt="Reloj y clima en esquina"><br>
-      <b>Reloj y clima discretos</b><br>
-      <sub>Solo la hora y tu ciudad arriba a la izquierda, sin anuncios ni tarjetas invasivas.</sub>
+      <img src="docs/screenshots/hud-weather-focus.png" alt="Reloj y clima minimalistas"><br>
+      <b>🌤️ Reloj y clima en una esquina</b><br>
+      <sub>Solo la hora y tu ciudad arriba a la izquierda, sin anuncios ni tarjetas estorbando.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/screenshots/home-orbital-galaxy3d.png" alt="Vista orbital"><br>
-      <b>Fondo vivo que no traba la tele</b><br>
-      <sub>Diseñado para correr fluido incluso en televisores con poca memoria.</sub>
+      <img src="docs/screenshots/home-orbital-galaxy3d.png" alt="Vista espacial completa"><br>
+      <b>🪐 Cosmos vivo y fluido</b><br>
+      <sub>Pensado para correr suave incluso en televisores económicos con poca memoria.</sub>
     </td>
   </tr>
 </table>
@@ -65,42 +67,63 @@
 
 <a id="que-cambia"></a>
 
-## Qué cambia en tu tele
+## ✨ ¿Por qué usar HyperSpace TV?
 
-- **Cero publicidad ni filas recomendadas:** reemplaza el inicio pesado de fábrica por solo las apps que realmente usas.
-- **Funciona con cualquier app instalada:** detecta automáticamente aplicaciones de streaming o APKs externas y les da el mismo estilo translúcido.
-- **Fondo espacial dinámico:** la Tierra cambia de iluminación hora por hora y se combina con estrellas, Luna con fases reales y galaxia en movimiento suave.
-- **Limpieza segura y reversible:** las herramientas incluidas solo desactivan apps de fábrica sin borrar nada; puedes volver atrás cuando quieras.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌌 Espacio vivo en tu tele</h3>
+      La Tierra cambia de iluminación hora por hora junto a estrellas en movimiento, la Luna con sus fases reales y una galaxia girando suavemente.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪟 Cualquier app se ve bien</h3>
+      Funciona con Netflix, YouTube, Disney+, Stremio o cualquier APK que instales: limpia el ícono y genera su borde luminoso automáticamente.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎛️ Cero anuncios ni relleno</h3>
+      Elimina las filas pesadas de recomendaciones y deja únicamente tus aplicaciones favoritas, el reloj y el clima de tu ciudad.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Seguro y siempre reversible</h3>
+      No borra aplicaciones del sistema ni requiere root. Si algún día quieres volver a como venía de fábrica, se revierte con un comando.
+    </td>
+  </tr>
+</table>
 
 ---
 
 <a id="quick-start"></a>
 
-## Cómo instalarlo
+## ⚡ Cómo instalarlo en 3 pasos
 
-1. **En tu tele:** entra a `Ajustes → Sistema / Acerca de` → presiona **OK 7 veces en Compilación** → vuelve a **Opciones para desarrolladores** y activa **Depuración USB / ADB por red**.
-2. **En tu computador:** clona el proyecto:
+1. **📺 En tu televisor:** entra a `Ajustes → Sistema / Acerca de` → presiona **OK 7 veces en Compilación** → entra a **Opciones para desarrolladores** y activa **Depuración USB / ADB por red**.
+2. **💻 En tu computador:** descarga este repositorio:
    ```bash
    git clone https://github.com/Joh4nn6/hyperspace-tv.git
    cd hyperspace-tv
    ```
-3. **Instala con tu asistente de IA (Antigravity, Claude Code, Codex, Gemini CLI, Cursor):**  
-   Abre la carpeta y pídele que siga [`prompts/PROMPT_UNIVERSAL_TV_SETUP.md`](prompts/PROMPT_UNIVERSAL_TV_SETUP.md).
+3. **🚀 Elige cómo instalarlo:**
+
+> [!TIP]
+> **¿Usas un asistente de IA (Antigravity, Claude Code, Codex, Gemini CLI, Cursor)?**  
+> Abre la carpeta `hyperspace-tv` y pídele que siga [`prompts/PROMPT_UNIVERSAL_TV_SETUP.md`](prompts/PROMPT_UNIVERSAL_TV_SETUP.md). Se encarga de respaldar tu tele, optimizarla sin riesgos e instalar el launcher por ti.
 
 <a id="doing-it-by-hand"></a>
 
 <details>
-<summary>O instálalo manualmente en 1 comando (Windows / macOS / Linux)</summary>
+<summary><b>🛠️ O ejecútalo manualmente en 1 comando (Windows / macOS / Linux)</b></summary>
 
 Requiere Python 3, JDK 17–22 y Android SDK 34.
 
-**Windows (PowerShell):**
+**🪟 Windows (PowerShell):**
 ```powershell
 python -m venv tools\venv; tools\venv\Scripts\python.exe -m pip install -r tools\requirements.txt
 powershell -ExecutionPolicy Bypass -File launcher\build-and-install.ps1 -TvHost 192.168.1.50
 ```
 
-**macOS / Linux:**
+**🐧 Linux / 🍎 macOS:**
 ```bash
 python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt
 TV_HOST=192.168.1.50 launcher/build-and-install.sh
@@ -112,16 +135,16 @@ TV_HOST=192.168.1.50 launcher/build-and-install.sh
 
 <a id="compatibilidad"></a>
 
-## Compatibilidad
+## 📺 ¿Funciona en mi televisor?
 
-| Sistema | Soporte |
+| Plataforma | Soporte |
 |---|---|
-| **Android TV / Google TV (Android 8.0+)** | Completo: launcher, fondo espacial y optimización ADB reversible. |
-| **Amazon Fire TV** | Solo limpieza por ADB (Fire OS bloquea cambiar el inicio por defecto). |
-| **Samsung (Tizen), LG (webOS), Roku, VIDAA** | No compatible (no usan Android). |
+| 🟢 **Android TV / Google TV (Android 8.0+)** | **Completo:** launcher, fondo espacial, tarjetas adaptables y limpieza ADB reversible. |
+| 🟡 **Amazon Fire TV** | **Parcial:** funcionan las herramientas ADB, pero Fire OS bloquea cambiar la pantalla de inicio. |
+| 🔴 **Samsung (Tizen), LG (webOS), Roku, VIDAA** | **No compatible:** no usan Android ni permiten instalar launchers externos. |
 
 <details>
-<summary>Ver más de 170 perfiles de televisores probados (<code>examples/</code>)</summary>
+<summary><b>📋 Ver más de 170 perfiles de televisores probados (<code>examples/</code>)</b></summary>
 
 <!-- tv-brands:start: generated by tools/gen_tables.py from examples/*/tv.json; edit those, not this -->
 
@@ -161,7 +184,7 @@ Lista completa en [examples/README.md](examples/README.md).
 <a id="contact"></a>
 
 <details>
-<summary>Documentación técnica, rollback y guías para desarrolladores</summary>
+<summary><b>📚 Documentación técnica, rollback y recursos para desarrolladores</b></summary>
 
 - **Arquitectura y contexto IA:** [docs/AI_CONTEXT.md](docs/AI_CONTEXT.md) · [docs/HYPERCOSMIC_TV_OS.md](docs/HYPERCOSMIC_TV_OS.md) · [skills/android-tv-launcher-architect/SKILL.md](skills/android-tv-launcher-architect/SKILL.md)
 - **Reglas de seguridad y prompts:** [AGENTS.md](AGENTS.md) · [prompts/README.md](prompts/README.md) · [docs/ARDUINO_AI_VOICE_ASSISTANT.md](docs/ARDUINO_AI_VOICE_ASSISTANT.md)
@@ -175,5 +198,5 @@ Lista completa en [examples/README.md](examples/README.md).
 <a id="licencia"></a>
 
 <p align="center">
-  <sub>Hecho por <a href="https://github.com/Joh4nn6">@Joh4nn6</a> &bull; Código abierto bajo licencia <a href="LICENSE">MIT</a> (con base de utilidades ADB de CleanYourTV).</sub>
+  <sub>Hecho por <a href="https://github.com/Joh4nn6">@Joh4nn6</a> 🇨🇱 &bull; Código abierto bajo licencia <a href="LICENSE">MIT</a> (con base de utilidades ADB de CleanYourTV).</sub>
 </p>
