@@ -1,4 +1,4 @@
-<a href="#licencia"><img src="docs/assets/chile-flag-pin-4k.png" align="right" width="124" alt="Bandera de Chile metálica"></a>
+<a href="#licencia"><img src="docs/assets/chile-glass-card-4k.png" align="right" width="148" alt="Bandera de Chile estilo HyperSpace TV"></a>
 
 <div align="center">
 
