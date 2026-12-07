@@ -1,4 +1,4 @@
-<a href="#licencia"><img src="docs/assets/chile-pin.svg" align="right" width="84" alt="Chile"></a>
+<a href="#licencia"><img src="docs/assets/chile-flag-pin-4k.png" align="right" width="124" alt="Bandera de Chile metálica"></a>
 
 <div align="center">
 
