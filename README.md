@@ -1,4 +1,4 @@
-<a href="#licencia"><img src="docs/assets/chile-pin.svg" align="right" width="144" alt="Pin Hecho en Chile"></a>
+<a href="#licencia"><img src="docs/assets/chile-pin.svg" align="right" width="84" alt="Chile"></a>
 
 <div align="center">
 
@@ -9,7 +9,6 @@
 
 [![Android TV](https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-API%2026%2B%20(8.0%2B)-0ea5e9?style=for-the-badge&logo=android&logoColor=white)](#televisores-compatibles)
 [![OpenGL ES 2.0](https://img.shields.io/badge/Motor%203D-OpenGL%20ES%202.0%20%2B%20GLSL-2563eb?style=for-the-badge&logo=opengl&logoColor=white)](#arquitectura-y-funciones)
-[![Hecho en Chile](https://img.shields.io/badge/Hecho%20en-Chile%20%F0%9F%87%A8%F0%9F%87%B1-d52b1e?style=for-the-badge&labelColor=0039a6)](#licencia)
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 <br>
@@ -187,5 +186,5 @@ Tabla completa de modelos en [examples/README.md](examples/README.md).
 
 ## 🇨🇱 Autor y Licencia
 
-- Proyecto creado, diseñado y optimizado para Android TV por **[@Joh4nn6](https://github.com/Joh4nn6)** desde **Chile** 🇨🇱.
+- Proyecto creado, diseñado y optimizado para Android TV por **[@Joh4nn6](https://github.com/Joh4nn6)** 🇨🇱.
 - Publicado gratuitamente como código abierto bajo licencia **[MIT](LICENSE)** *(apoyado en las utilidades de seguridad ADB reversibles de CleanYourTV)*.

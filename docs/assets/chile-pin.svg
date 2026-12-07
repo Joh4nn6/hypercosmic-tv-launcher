@@ -1,46 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="148" height="52" viewBox="0 0 148 52" role="img" aria-label="Hecho en Chile">
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="58" viewBox="0 0 84 58" role="img" aria-label="Chile">
   <defs>
-    <linearGradient id="pinFrame" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#d52b1e" stop-opacity="0.8"/>
+    <!-- Brushed titanium / chrome outer frame -->
+    <linearGradient id="metalFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="22%" stop-color="#94a3b8"/>
+      <stop offset="48%" stop-color="#e2e8f0"/>
+      <stop offset="76%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
     </linearGradient>
-    <linearGradient id="pinBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1e293b"/>
-      <stop offset="100%" stop-color="#0b1120"/>
+
+    <!-- Recessed dark gunmetal bevel -->
+    <linearGradient id="innerBevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#334155"/>
     </linearGradient>
-    <linearGradient id="flagGloss" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
-      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.18"/>
+
+    <!-- Anodized metallic flag colors -->
+    <linearGradient id="metalWhite" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
     </linearGradient>
-    <clipPath id="flagClip">
-      <rect x="11" y="12" width="40" height="28" rx="5" ry="5"/>
+
+    <linearGradient id="metalRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="45%" stop-color="#d52b1e"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+
+    <linearGradient id="metalBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="50%" stop-color="#0039a6"/>
+      <stop offset="100%" stop-color="#002366"/>
+    </linearGradient>
+
+    <!-- Enamel / glass specular sweep -->
+    <linearGradient id="specularSweep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="32%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.0"/>
+      <stop offset="82%" stop-color="#000000" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <clipPath id="flagRounded">
+      <rect x="7" y="7" width="70" height="44" rx="7" ry="7"/>
     </clipPath>
   </defs>
 
-  <!-- Outer metallic pin bezel -->
-  <rect x="1" y="1" width="146" height="50" rx="14" ry="14" fill="url(#pinBg)" stroke="url(#pinFrame)" stroke-width="1.6"/>
-  <!-- Top pin-tack dot -->
-  <circle cx="136" cy="11" r="3" fill="#38bdf8"/>
-  <circle cx="136" cy="11" r="1.2" fill="#e0f2fe"/>
+  <!-- Metallic bezel body -->
+  <rect x="2" y="2" width="80" height="54" rx="12" ry="12" fill="url(#metalFrame)" stroke="#334155" stroke-opacity="0.45" stroke-width="1"/>
+  <!-- Inner gunmetal recess -->
+  <rect x="5" y="5" width="74" height="48" rx="9" ry="9" fill="url(#innerBevel)"/>
 
-  <!-- Chilean Flag -->
-  <g clip-path="url(#flagClip)">
-    <!-- Top white stripe -->
-    <rect x="11" y="12" width="40" height="14" fill="#ffffff"/>
-    <!-- Bottom red stripe -->
-    <rect x="11" y="26" width="40" height="14" fill="#d52b1e"/>
-    <!-- Blue canton -->
-    <rect x="11" y="12" width="15" height="14" fill="#0039a6"/>
-    <!-- 5-point star centered at (18.5, 19) -->
-    <polygon points="18.5,14.5 19.65,17.8 23.1,17.85 20.35,19.9 21.35,23.2 18.5,21.2 15.65,23.2 16.65,19.9 13.9,17.85 17.35,17.8" fill="#ffffff"/>
-    <!-- Glass reflection -->
-    <rect x="11" y="12" width="40" height="28" fill="url(#flagGloss)"/>
+  <!-- Metallic Chilean flag surface -->
+  <g clip-path="url(#flagRounded)">
+    <rect x="7" y="7" width="70" height="22" fill="url(#metalWhite)"/>
+    <rect x="7" y="29" width="70" height="22" fill="url(#metalRed)"/>
+    <rect x="7" y="7" width="24" height="22" fill="url(#metalBlue)"/>
+
+    <!-- Subtle star shadow -->
+    <polygon points="19.3,12.2 20.71,16.46 25.20,16.48 21.58,19.14 22.94,23.42 19.3,20.8 15.66,23.42 17.02,19.14 13.40,16.48 17.89,16.46" fill="#001a4d" fill-opacity="0.45"/>
+    <!-- 5-point star -->
+    <polygon points="19,11.8 20.41,16.06 24.90,16.08 21.28,18.74 22.64,23.02 19,20.4 15.36,23.02 16.72,18.74 13.10,16.08 17.59,16.06" fill="#ffffff"/>
+
+    <!-- Diagonal gloss reflection -->
+    <rect x="7" y="7" width="70" height="44" fill="url(#specularSweep)"/>
   </g>
-  <rect x="11" y="12" width="40" height="28" rx="5" ry="5" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.9"/>
 
-  <!-- Label -->
-  <text x="61" y="22" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.1" fill="#94a3b8">HECHO EN</text>
-  <text x="61" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="0.9" fill="#f8fafc">CHILE</text>
+  <!-- Crisp inner chrome edge highlight -->
+  <rect x="7" y="7" width="70" height="44" rx="7" ry="7" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.9"/>
 </svg>
