@@ -1,134 +1,127 @@
-<a href="#licencia"><img src="docs/assets/chile-glass-card-4k.png" align="right" width="148" alt="Bandera de Chile estilo HyperSpace TV"></a>
+<p align="right">
+  <a href="#licencia"><img src="docs/assets/chile-glass-badge-4k.png" width="96" alt="Chile"></a>
+</p>
 
 <div align="center">
 
-# 🌌 HyperSpace TV
+<h1>HyperSpace TV</h1>
 
-**Launcher minimalista acelerado por hardware para Android TV & Google TV**  
-*🪐 Motor Espacial 3D en OpenGL ES 2.0 · 🌍 Tierra Solar 24h · 🪟 Glass Metálico · 🛡️ ADB 100% Reversible*
+<p><b>Pantalla de inicio limpia, rápida y animada para Android TV y Google TV.</b></p>
 
-[![Android TV](https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-API%2026%2B%20(8.0%2B)-0ea5e9?style=for-the-badge&logo=android&logoColor=white)](#televisores-compatibles)
-[![OpenGL ES 2.0](https://img.shields.io/badge/Motor%203D-OpenGL%20ES%202.0%20%2B%20GLSL-2563eb?style=for-the-badge&logo=opengl&logoColor=white)](#arquitectura-y-funciones)
-[![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-16a34a?style=for-the-badge)](LICENSE)
+<p>
+  <a href="#capturas">Capturas</a> &nbsp;&bull;&nbsp;
+  <a href="#que-cambia">Qué hace</a> &nbsp;&bull;&nbsp;
+  <a href="#quick-start">Instalación</a> &nbsp;&bull;&nbsp;
+  <a href="#compatibilidad">Compatibilidad</a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Android%20TV%20%2F%20Google%20TV-8.0%2B-18181b?style=flat-square" alt="Android TV 8.0+">
+  <img src="https://img.shields.io/badge/Licencia-MIT-18181b?style=flat-square" alt="Licencia MIT">
+</p>
 
 <br>
 
-<img src="docs/screenshots/home-orbital-galaxy3d.png" alt="Pantalla principal de HyperSpace TV: Tierra Solar 24h, Luna 3D, Galaxia Espiral 3D, campo estelar y dock translúcido metálico" width="900">
+<img src="docs/screenshots/home-orbital-galaxy3d.png" alt="HyperSpace TV en pantalla principal" width="900">
 
-<p><em>📸 Captura real en Smart TV (1920×1080): Tierra solar sincronizada por hora, Luna 3D NASA LROC 2K, galaxia espiral 3D inclinada, campo estelar de profundidad y dock metálico translúcido.</em></p>
+<p><sub>Captura directa desde un televisor real (1920×1080): la Tierra cambia según la hora, la Luna acompaña sus fases y la galaxia gira al fondo.</sub></p>
 
 </div>
 
 ---
 
-## 📸 Galería Real en Televisor
+<a id="capturas"></a>
+
+## Capturas reales
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/screenshots/app-library-glass.png" alt="Biblioteca horizontal de apps con tarjetas metálicas adaptables"><br>
-      <strong>📚 Biblioteca Horizontal Glass</strong><br>
-      <sub>Detecta automáticamente cualquier app instalada, recorta placas opacas y crea tarjetas metálicas con su color dominante.</sub>
+      <img src="docs/screenshots/app-library-glass.png" alt="Biblioteca de aplicaciones"><br>
+      <b>Todas tus apps en tarjetas translúcidas</b><br>
+      <sub>Adapta automáticamente los íconos de cualquier aplicación instalada.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/screenshots/launcher-settings-hyperos.png" alt="Ajustes del launcher inspirados en HyperOS y HarmonyOS"><br>
-      <strong>⚙️ Ajustes Estilo HyperOS / HarmonyOS</strong><br>
-      <sub>Paneles oscuros translúcidos para columnas del dock, filas, opacidad, animaciones y clima por ciudad.</sub>
+      <img src="docs/screenshots/launcher-settings-hyperos.png" alt="Ajustes en pantalla"><br>
+      <b>Ajustes simples en pantalla</b><br>
+      <sub>Cambia columnas, filas, opacidad, animaciones y ciudad del clima sin reiniciar.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="docs/screenshots/hud-weather-focus.png" alt="HUD minimalista de reloj y clima"><br>
-      <strong>🌤️ HUD Minimalista en Esquina</strong><br>
-      <sub>Hora, ciudad y pronóstico en la esquina superior izquierda con halo de foco cian al navegar con el control.</sub>
+      <img src="docs/screenshots/hud-weather-focus.png" alt="Reloj y clima en esquina"><br>
+      <b>Reloj y clima discretos</b><br>
+      <sub>Solo la hora y tu ciudad arriba a la izquierda, sin anuncios ni tarjetas invasivas.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="docs/screenshots/home-orbital-galaxy3d.png" alt="Cosmos orbital en tiempo real"><br>
-      <strong>🪐 Cosmos Orbital en Tiempo Real</strong><br>
-      <sub>Galaxia espiral 3D inclinada (~58°), nebulosa de Vía Láctea en FBO, Luna con eclipses y Tierra 24h en GPU.</sub>
+      <img src="docs/screenshots/home-orbital-galaxy3d.png" alt="Vista orbital"><br>
+      <b>Fondo vivo que no traba la tele</b><br>
+      <sub>Diseñado para correr fluido incluso en televisores con poca memoria.</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-<a id="arquitectura-y-funciones"></a>
+<a id="que-cambia"></a>
 
-## ✨ ¿Qué incluye HyperSpace TV?
+## Qué cambia en tu tele
 
-> 💡 **Rendimiento pensado para Smart TV reales:** No usa motores pesados como Unity o Unreal. Combina un **motor propio en OpenGL ES 2.0 / GLSL** en hilo separado (`TextureView` + `EGL14` + `Choreographer`) con una interfaz nativa acelerada por **HWUI `RenderThread`**, logrando fluidez incluso en televisores `low_ram` (ARM Mali-G52).
-
-| Capa | Tecnología | Qué hace por ti |
-|---|---|---|
-| 🪐 **Galaxia Espiral 3D** | Shader GLSL `GALAXY_3D_FS` | Disco galáctico inclinado (~58°) con núcleo cálido, brazos azules y bandas de polvo viajando en ciclo de 120s detrás de la Tierra. |
-| 🌕 **Luna 3D Astronómica** | `MOON_FS` + `SpaceAstronomy` + `MoonCycle` | Relieve lunar NASA LROC 2K, fases reales según UTC/zona horaria, libración óptica y eclipses lunares en vivo. |
-| ✨ **Vía Láctea y Estrellas** | FBO `480×270` (`MILKYWAY_FS`) + `GL_POINTS` | 1,600–1,850 estrellas espectrales en 3 planos de profundidad, supergigantes con difracción y estrellas fugaces ocasionales. |
-| 🌍 **Tierra Solar 24 Horas** | `Earth24HourWallpaper` (`HARDWARE` VRAM) | 24 fotografías terrestres (`tierra_00..23.jpg`) cargadas directo en memoria de GPU según la hora local del televisor. |
-| 🎨 **Tarjetas Universales** | `AppIconHelper` + `AppAdapter` | Adapta **cualquier app** (Netflix, YouTube, Stremio o APKs externas) con brillo especular de `540 ms` y foco instantáneo en D-pad. |
-| 🛡️ **ADB Seguro y Reversible** | Suite Python pura (`tools/`) | Respalda paquetes antes de tocar nada, optimiza con `pm disable-user` (jamás desinstala) y permite revertir todo en 1 comando. |
+- **Cero publicidad ni filas recomendadas:** reemplaza el inicio pesado de fábrica por solo las apps que realmente usas.
+- **Funciona con cualquier app instalada:** detecta automáticamente aplicaciones de streaming o APKs externas y les da el mismo estilo translúcido.
+- **Fondo espacial dinámico:** la Tierra cambia de iluminación hora por hora y se combina con estrellas, Luna con fases reales y galaxia en movimiento suave.
+- **Limpieza segura y reversible:** las herramientas incluidas solo desactivan apps de fábrica sin borrar nada; puedes volver atrás cuando quieras.
 
 ---
 
 <a id="quick-start"></a>
 
-## ⚡ Instalación Rápida (Con IA o en 1 Comando)
+## Cómo instalarlo
 
-1. **📺 En tu televisor:** entra a `Ajustes → Sistema / Preferencias → Acerca de` → presiona **OK 7 veces en Compilación** → vuelve a **Opciones para desarrolladores** y activa **Depuración USB / ADB por red**.
-2. **💻 Clona este repositorio:**
+1. **En tu tele:** entra a `Ajustes → Sistema / Acerca de` → presiona **OK 7 veces en Compilación** → vuelve a **Opciones para desarrolladores** y activa **Depuración USB / ADB por red**.
+2. **En tu computador:** clona el proyecto:
    ```bash
-   git clone https://github.com/Joh4nn6/hypercosmic-tv-launcher.git
-   cd hypercosmic-tv-launcher
+   git clone https://github.com/Joh4nn6/hyperspace-tv.git
+   cd hyperspace-tv
    ```
-3. **🤖 Opción fácil con tu IA (Antigravity, Claude Code, Codex, Gemini CLI, Cursor):**  
-   Abre la carpeta en tu asistente y pega el prompt de [**`prompts/PROMPT_UNIVERSAL_TV_SETUP.md`**](prompts/PROMPT_UNIVERSAL_TV_SETUP.md).
+3. **Instala con tu asistente de IA (Antigravity, Claude Code, Codex, Gemini CLI, Cursor):**  
+   Abre la carpeta y pídele que siga [`prompts/PROMPT_UNIVERSAL_TV_SETUP.md`](prompts/PROMPT_UNIVERSAL_TV_SETUP.md).
 
 <a id="doing-it-by-hand"></a>
 
 <details>
-<summary><b>🛠️ Instalación manual en 1 comando (Windows PowerShell / macOS / Linux)</b></summary>
+<summary>O instálalo manualmente en 1 comando (Windows / macOS / Linux)</summary>
 
-**Requisitos:** Python 3, JDK 17–22 (con `jlink`) y Android SDK Platform 34 (`build-tools 34.0.0+`).
+Requiere Python 3, JDK 17–22 y Android SDK 34.
 
-- **🪟 Windows (PowerShell):**
-  ```powershell
-  python -m venv tools\venv; tools\venv\Scripts\python.exe -m pip install -r tools\requirements.txt
-  powershell -ExecutionPolicy Bypass -File launcher\build-and-install.ps1 -TvHost 192.168.1.50
-  ```
-- **🐧 Linux / 🍎 macOS:**
-  ```bash
-  python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt
-  TV_HOST=192.168.1.50 launcher/build-and-install.sh
-  ```
+**Windows (PowerShell):**
+```powershell
+python -m venv tools\venv; tools\venv\Scripts\python.exe -m pip install -r tools\requirements.txt
+powershell -ExecutionPolicy Bypass -File launcher\build-and-install.ps1 -TvHost 192.168.1.50
+```
 
-> El script compila el APK release (`~1.04 MB`), sube automáticamente las 24 texturas de la Tierra (`tools/push_earth_24h.*`), compila AOT (`speed`) y activa **HyperSpace TV** como pantalla Home sin borrar el launcher original.
+**macOS / Linux:**
+```bash
+python3 -m venv tools/venv && tools/venv/bin/pip install -r tools/requirements.txt
+TV_HOST=192.168.1.50 launcher/build-and-install.sh
+```
 
 </details>
 
 ---
 
-## 🧠 Guías, Contexto para IA y Prompts
+<a id="compatibilidad"></a>
 
-- 🤖 **[docs/AI_CONTEXT.md](docs/AI_CONTEXT.md)** — Resumen técnico completo para que cualquier IA entienda el proyecto al instante.
-- 🛡️ **[AGENTS.md](AGENTS.md)** — Reglas de seguridad ADB para evitar brickeos al usar IAs en tu televisor.
-- 🧠 **[skills/android-tv-launcher-architect/SKILL.md](skills/android-tv-launcher-architect/SKILL.md)** — Skill lista para copiar/usar enfocada en Android TV y OpenGL ES 2.0.
-- 📖 **[docs/HYPERCOSMIC_TV_OS.md](docs/HYPERCOSMIC_TV_OS.md)** — Arquitectura visual detallada y pipeline gráfico.
-- 💬 **[prompts/README.md](prompts/README.md)** — Colección de prompts listos para instalar, personalizar colores/apps o auditar el código.
-- 🎙️ **[docs/ARDUINO_AI_VOICE_ASSISTANT.md](docs/ARDUINO_AI_VOICE_ASSISTANT.md)** — Concepto para integrar asistente de voz local con Arduino Ethernet + teléfono antiguo.
+## Compatibilidad
 
----
-
-<a id="televisores-compatibles"></a>
-
-## 📺 Televisores Compatibles
-
-| Plataforma | Soporte |
+| Sistema | Soporte |
 |---|---|
-| 🟢 **Android TV / Google TV (Android 8.0+ / API 26+)** | **Soporte completo:** launcher HyperSpace TV, motor 3D, Tierra 24h y optimización ADB reversible. |
-| 🟡 **Amazon Fire TV** | Solo herramientas ADB (Fire OS bloquea reemplazar el Home por defecto en la mayoría de versiones). |
-| 🔴 **Samsung (Tizen), LG (webOS), Roku, VIDAA** | No compatibles (no usan Android ni exponen ADB). |
+| **Android TV / Google TV (Android 8.0+)** | Completo: launcher, fondo espacial y optimización ADB reversible. |
+| **Amazon Fire TV** | Solo limpieza por ADB (Fire OS bloquea cambiar el inicio por defecto). |
+| **Samsung (Tizen), LG (webOS), Roku, VIDAA** | No compatible (no usan Android). |
 
 <details>
-<summary><b>📋 Ver catálogo de 170+ perfiles de televisores probados (<code>examples/</code>)</b></summary>
+<summary>Ver más de 170 perfiles de televisores probados (<code>examples/</code>)</summary>
 
 <!-- tv-brands:start: generated by tools/gen_tables.py from examples/*/tv.json; edit those, not this -->
 
@@ -154,7 +147,7 @@ Alwtniet, Anker Nebula, BYINTEK, Epson, Formovie, Gadnic, HOTACK, HY320, JMGO, M
 
 <!-- tv-brands:end -->
 
-Tabla completa de modelos en [examples/README.md](examples/README.md).
+Lista completa en [examples/README.md](examples/README.md).
 
 </details>
 
@@ -168,15 +161,12 @@ Tabla completa de modelos en [examples/README.md](examples/README.md).
 <a id="contact"></a>
 
 <details>
-<summary><b>⚙️ Detalles técnicos del launcher, rollback y solución de problemas</b></summary>
+<summary>Documentación técnica, rollback y guías para desarrolladores</summary>
 
-- **🎛️ Personalización sin recompilar:** Puedes ajustar columnas (`4` a `7`), filas extra (`0` a `3`), opacidad del dock, estilo de vidrio, botones de colores y clima directamente desde **Ajustes del Launcher** o enviando temas con `tools/theme.ps1` / `tools/theme.sh` ([`themes/`](themes/)). Ver detalle en [docs/launcher.md](docs/launcher.md).
-- **🔄 Restaurar la TV de fábrica (100% reversible):**
-  ```bash
-  TV_HOST=192.168.1.50 tools/restore.sh examples/<tu-tv>/debloat.txt
-  ```
-  Todo queda documentado en [docs/restore.md](docs/restore.md) y [docs/firmware-updates.md](docs/firmware-updates.md).
-- **🛡️ Seguridad y privacidad:** No requiere root ni borra paquetes del sistema. Si usaste ADB por Wi-Fi, al terminar recuerda desactivar **Depuración USB/Red** en la TV y verificar que el puerto cerró con `python3 tools/adb-closed.py <IP_TV>`. Más respuestas en [docs/faq.md](docs/faq.md), [docs/privacy.md](docs/privacy.md), [docs/REMOTE.md](docs/REMOTE.md) y [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
+- **Arquitectura y contexto IA:** [docs/AI_CONTEXT.md](docs/AI_CONTEXT.md) · [docs/HYPERCOSMIC_TV_OS.md](docs/HYPERCOSMIC_TV_OS.md) · [skills/android-tv-launcher-architect/SKILL.md](skills/android-tv-launcher-architect/SKILL.md)
+- **Reglas de seguridad y prompts:** [AGENTS.md](AGENTS.md) · [prompts/README.md](prompts/README.md) · [docs/ARDUINO_AI_VOICE_ASSISTANT.md](docs/ARDUINO_AI_VOICE_ASSISTANT.md)
+- **Uso avanzado y restauración:** [docs/launcher.md](docs/launcher.md) · [docs/restore.md](docs/restore.md) · [docs/firmware-updates.md](docs/firmware-updates.md) · [docs/faq.md](docs/faq.md) · [docs/privacy.md](docs/privacy.md) · [docs/REMOTE.md](docs/REMOTE.md) · [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)
+- **Temas personalizados:** `tools/theme.ps1` / `tools/theme.sh` ([`themes/`](themes/))
 
 </details>
 
@@ -184,7 +174,6 @@ Tabla completa de modelos en [examples/README.md](examples/README.md).
 
 <a id="licencia"></a>
 
-## 🇨🇱 Autor y Licencia
-
-- Proyecto creado, diseñado y optimizado para Android TV por **[@Joh4nn6](https://github.com/Joh4nn6)** 🇨🇱.
-- Publicado gratuitamente como código abierto bajo licencia **[MIT](LICENSE)** *(apoyado en las utilidades de seguridad ADB reversibles de CleanYourTV)*.
+<p align="center">
+  <sub>Hecho por <a href="https://github.com/Joh4nn6">@Joh4nn6</a> &bull; Código abierto bajo licencia <a href="LICENSE">MIT</a> (con base de utilidades ADB de CleanYourTV).</sub>
+</p>
