@@ -39,12 +39,16 @@ SKIP_UPSTREAM_ENGLISH_README = {
 
 def main() -> int:
     root = pathlib.Path(__file__).resolve().parents[1]
+    tests_dir = root / "tests"
+    for p in (str(tests_dir), str(root)):
+        if p not in sys.path:
+            sys.path.insert(0, p)
     loader = unittest.TestLoader()
     suite = unittest.TestSuite()
-    for path in sorted((root / "tests").glob("test_*.py")):
+    for path in sorted(tests_dir.glob("test_*.py")):
         if path.name in SKIP_UPSTREAM_ENGLISH_README:
             continue
-        suite.addTests(loader.discover(str(root / "tests"), pattern=path.name))
+        suite.addTests(loader.discover(str(tests_dir), pattern=path.name, top_level_dir=str(tests_dir)))
     result = unittest.TextTestRunner(verbosity=1).run(suite)
     return 0 if result.wasSuccessful() else 1
 
