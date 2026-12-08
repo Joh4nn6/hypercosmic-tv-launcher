@@ -61,6 +61,18 @@
       <sub>Pensado para correr suave incluso en televisores económicos con poca memoria.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/home-cosmos-clean-dec08.png" alt="Vista orbital limpia en reposo"><br>
+      <b>🌍 Vista orbital limpia en reposo</b><br>
+      <sub>La Tierra rota según la hora y la Luna avanza siguiendo su órbita y fase real.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/home-apps-dock-dec08.png" alt="Dock activo con aplicaciones instaladas"><br>
+      <b>🎯 Dock activo con apps en vivo</b><br>
+      <sub>Tarjetas translúcidas con halo de foco, hora actual y pronóstico de tu ciudad.</sub>
+    </td>
+  </tr>
 </table>
 
 ---
